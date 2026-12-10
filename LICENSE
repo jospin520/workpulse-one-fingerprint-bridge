@@ -1,0 +1,84 @@
+PROPRIETARY SOFTWARE LICENSE
+
+WorkPulse One Fingerprint Bridge  
+Version 1.0.0 — December 09, 2026
+
+Copyright © 2026 Jospin Cinesha Hamuli. All rights reserved.
+
+Developed for the WorkPulse One project, presented under the JIREH TECHNOLOGIES INNOVATIONS name.
+
+### 1. OWNERSHIP
+
+The WorkPulse One Fingerprint Bridge software, including its original source code, executable files, installer, documentation, design and related materials (collectively referred to as the "Software"), is proprietary software.
+
+Except for third-party components identified separately, the original Software is owned by its copyright holder, Jospin Cinesha Hamuli.
+
+WorkPulse One and JIREH TECHNOLOGIES INNOVATIONS are project and brand names used in connection with the Software. This notice does not represent that JIREH TECHNOLOGIES INNOVATIONS is a registered legal entity.
+
+### 2. LIMITED PERMISSION TO USE
+
+Subject to this licence, the copyright holder grants the recipient a limited, non-exclusive, non-transferable and revocable permission to install and use the Software solely as an accompanying component of an authorized WorkPulse One deployment and for its intended operation with a supported ZKTeco ZK9500 device.
+
+This permission does not transfer ownership of the Software and does not grant any rights beyond those expressly stated in this licence.
+
+### 3. RESTRICTIONS
+
+Unless the copyright holder gives prior written permission, you may not:
+
+a. Copy, reproduce or distribute the Software, in whole or in part, except for installation and use expressly permitted under section 2.
+
+b. Modify, adapt, translate, reverse engineer, decompile or disassemble the Software, except to the extent that applicable law expressly prohibits such restriction.
+
+c. Sell, rent, lease, sublicense, publish, make available for download, or commercially exploit the Software separately from an authorized WorkPulse One deployment.
+
+d. Remove, alter or obscure copyright, ownership, trademark or licence notices.
+
+e. Claim authorship of, or ownership over, the original Software.
+
+### 4. THIRD-PARTY COMPONENTS
+
+This licence applies only to the original WorkPulse One Fingerprint Bridge materials owned by the copyright holder.
+
+It does not grant rights to ZKTeco SDKs, drivers, libraries, firmware, trademarks or any other third-party material.
+
+Third-party components must be obtained, installed and used under the terms of their respective owners.
+
+They are not included in this licence.
+
+No affiliation with, sponsorship by, or endorsement from ZKTeco is claimed.
+
+### 5. NO WARRANTY
+
+To the maximum extent permitted by applicable law, the Software is provided "AS IS" and "AS AVAILABLE", without warranties or conditions of any kind, whether express, implied or statutory, including warranties of merchantability, fitness for a particular purpose, accuracy, availability or non-infringement.
+
+The copyright holder does not warrant that the Software will operate without interruption, errors, compatibility issues or defects on every computer or with every device configuration.
+
+### 6. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for indirect, incidental, special, consequential or punitive damages, loss of data, loss of profits, business interruption, or costs arising from the use of or inability to use the Software.
+
+Nothing in this licence excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
+### 7. TERMINATION
+
+This permission terminates automatically if you materially breach this licence.
+
+Upon termination, you must stop using the Software and delete copies in your possession or control, except where retention is required by applicable law.
+
+### 8. RESERVATION OF RIGHTS
+
+All rights not expressly granted in this licence are reserved by the copyright holder.
+
+### 9. GOVERNING LAW
+
+This licence is governed by the applicable laws determined by the competent court under the relevant conflict-of-law rules.
+
+Nothing in this section removes any mandatory consumer or statutory rights that cannot lawfully be excluded.
+
+### 10. CONTACT AND PERMISSIONS
+
+For written permission to use the Software beyond the scope of this licence, contact the WorkPulse One project through its official support channels.
+
+---
+
+END OF LICENCE
